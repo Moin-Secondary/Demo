@@ -1,4 +1,6 @@
 #!/bin/bash
 set -e
-# Example: install VS Code (code-server) in the container
-curl -fsSL https://code-server.dev/install.sh | sh
+
+# Install code-server into ~/.local (no root required)
+curl -fsSL https://code-server.dev/install.sh | sh -s -- --method=standalone
+rm -rf ~/.cache/code-server
