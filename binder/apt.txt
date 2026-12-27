@@ -1,0 +1,5 @@
+curl
+wget
+tmux
+htop
+openssh-client
