@@ -1,5 +1,10 @@
 curl
 wget
+git
+vim
+nano
 tmux
 htop
-openssh-client
+jq
+unzip
+build-essential
